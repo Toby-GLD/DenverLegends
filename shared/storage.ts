@@ -9,7 +9,7 @@ import {
   type SponsorEngagementEvent, type InsertSponsorEngagementEvent,
   type CampaignSettings
 } from "@shared/schema";
-import { db } from "./db";
+import { db } from "../server/db";
 import { eq, desc, and, sql, count } from "drizzle-orm";
 
 export interface IStorage {

@@ -1,6 +1,6 @@
 import type { Express } from "express";
 import { createServer, type Server } from "http";
-import { storage } from "./storage";
+import { storage } from "@shared/storage";
 import { sponsorAnalyticsService } from "./sponsor-analytics-service";
 import { insertUserSchema, insertBusinessSchema, insertNominationSchema, insertVoteSchema, insertSpecialNominationSchema, insertSpecialVoteSchema, insertSponsorEngagementEventSchema } from "@shared/schema";
 import { z } from "zod";
